@@ -1,4 +1,4 @@
-CYBERWITHHASHIM LOGO KIT (final, 11 Dec 2026)
+CYBERWITHHASHIM LOGO KIT (final v3, 11 Dec 2026)
 
 THE MARK
 A classic upright serif H inside gold code brackets.
@@ -17,12 +17,13 @@ Ivory      #F3EEE3  (letters on dark)
 FONTS (free, Google Fonts)
 Manrope Light 300   "cyberwith", body text
 Manrope Medium 500  taglines and labels (wide letter spacing)
-Cormorant Garamond Bold 700   "ashim" (the H is the custom mark)
+Cormorant Garamond Bold 700   "ashim" (the H in Hashim is a plain serif H with the gold crossbar)
 
 FILES
 svg/  Vector files, text already converted to shapes (open in Canva, Figma, Illustrator, browser)
 png/  Transparent PNGs, 2400 px
-  symbol-*      the H mark alone (profile, watermark, favicon)
+  symbol-*        full H mark with shield (large uses: end cards, website header, slides)
+  symbol-small-*  bracketed H with power bar only, thicker brackets (anything under about 150 px)
   horizontal-*  mark + name + line (banners, slides, LinkedIn, letterhead)
   stacked-*     mark above name (posters, end cards, video)
   -dark  for dark backgrounds    -light for light backgrounds
@@ -37,4 +38,5 @@ video/
 RULES
 - Keep clear space around the logo of at least the width of one bracket-to-stem gap.
 - Do not stretch, slant, recolour outside the palette, or add shadows.
-- Smallest size: symbol 24 px, horizontal logo 160 px wide.
+- Use the full symbol at 150 px and above; below that use symbol-small.
+- Smallest size: symbol-small 20 px, horizontal logo 160 px wide.
